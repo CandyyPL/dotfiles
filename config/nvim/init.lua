@@ -26,6 +26,9 @@ o.numberwidth = 6
 -- mouse support
 o.mouse = "a"
 
+-- scrolling
+o.mousescroll = "ver:1,hor:0"
+
 -- searching
 o.ignorecase = true
 o.smartcase = true
