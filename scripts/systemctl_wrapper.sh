@@ -3,15 +3,17 @@
 action=$1
 target=$2
 
-if [[ $1 == 'y' ]]; then
+if [[ $1 == 'start' ]]; then
   systemctl start $2
-elif [[ $1 == 'n' ]]; then
+elif [[ $1 == 'stop' ]]; then
   systemctl stop $2
-elif [[ $1 == 'e' ]]; then
+elif [[ $1 == 'restart' ]]; then
+  systemctl restart $2
+elif [[ $1 == 'enable' ]]; then
   systemctl enable $2
-elif [[ $1 == 'd' ]]; then
+elif [[ $1 == 'disable' ]]; then
   systemctl disable $2
-elif [[ $1 == 's' ]]; then
+elif [[ $1 == 'status' ]]; then
   systemctl status $2
 fi
 
