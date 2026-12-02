@@ -37,3 +37,6 @@ alias gitl="git log --graph --decorate --oneline"
 alias fzf="fzf -e"
 
 eval "$(starship init fish)"
+
+# Created by `pipx` on 2026-10-11 12:38:21
+set PATH $PATH /home/candyy/.local/bin
