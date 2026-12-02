@@ -20,7 +20,7 @@ super + d
 
 # toggle polybar
 super + ctrl + p
-  polybar-msg cmd toggle
+  polybar-msg cmd toggle; bspc config top_padding {0,34}
 
 # lock screen
 super + ctrl + L
